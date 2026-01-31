@@ -1,0 +1,139 @@
+.events-panel {
+  text-align: left;
+}
+
+.events-panel h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.no-events {
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px dashed #ddd;
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.event-card {
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.event-card.low-impact {
+  border-left: 4px solid #28a745;
+}
+
+.event-card.medium-impact {
+  border-left: 4px solid #ffc107;
+}
+
+.event-card.high-impact {
+  border-left: 4px solid #dc3545;
+}
+
+.event-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.event-icon {
+  font-size: 1.5rem;
+}
+
+.event-header h4 {
+  margin: 0;
+  flex: 1;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.event-impact {
+  background: #f8f9fa;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+}
+
+.event-description {
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.event-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.affected-regions,
+.affected-crops {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.affected-regions strong,
+.affected-crops strong {
+  color: #333;
+  min-width: 120px;
+}
+
+.affected-regions span,
+.affected-crops span {
+  color: #666;
+  background: #f8f9fa;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .event-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .event-header h4 {
+    font-size: 1.1rem;
+  }
+  
+  .event-details {
+    gap: 12px;
+  }
+  
+  .affected-regions,
+  .affected-crops {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  
+  .affected-regions strong,
+  .affected-crops strong {
+    min-width: auto;
+  }
+}

@@ -1,0 +1,145 @@
+.weather-widget h2 {
+  color: #333;
+  margin-bottom: 5px;
+  font-size: 1.5rem;
+}
+
+.weather-location {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.current-weather {
+  margin-bottom: 25px;
+}
+
+.current-main {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.weather-icon {
+  font-size: 3rem;
+}
+
+.temperature {
+  display: flex;
+  flex-direction: column;
+}
+
+.temp-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.condition {
+  color: #666;
+  font-size: 1rem;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.detail-icon {
+  font-size: 1.1rem;
+}
+
+.weather-forecast h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.forecast-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 5px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.day-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.forecast-icon {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.temp-range {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.max-temp {
+  font-weight: 600;
+  color: #333;
+}
+
+.min-temp {
+  color: #666;
+  font-size: 0.7rem;
+}
+
+.rain-chance {
+  color: #007bff;
+  font-size: 0.7rem;
+}
+
+.weather-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .current-main {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .weather-details {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .forecast-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  
+  .forecast-day {
+    padding: 8px 4px;
+  }
+}

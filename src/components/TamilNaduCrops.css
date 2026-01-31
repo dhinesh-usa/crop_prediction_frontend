@@ -1,0 +1,206 @@
+.tn-crops-modal {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 1200px;
+  width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.tn-crops-content .description {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.districts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.district-crop-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #dee2e6;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.district-crop-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.district-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.district-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.crop-icon {
+  font-size: 2rem;
+}
+
+.dominant-crop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  border-left: 4px solid #28a745;
+}
+
+.crop-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.percentage {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.percentage.high-percentage {
+  background: #d4edda;
+  color: #155724;
+}
+
+.percentage.medium-percentage {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.percentage.low-percentage {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.crop-breakdown h4 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.crop-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.crop-label {
+  min-width: 120px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 20px;
+  background: #e9ecef;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.district-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #dee2e6;
+}
+
+.stat {
+  font-size: 0.9rem;
+  color: #666;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .tn-crops-modal {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .districts-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .district-crop-card {
+    padding: 15px;
+  }
+  
+  .dominant-crop {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .crop-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+  
+  .crop-label {
+    min-width: auto;
+    text-align: center;
+  }
+  
+  .district-stats {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

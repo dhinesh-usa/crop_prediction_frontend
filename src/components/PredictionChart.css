@@ -1,0 +1,148 @@
+.prediction-chart {
+  text-align: left;
+}
+
+.chart-header {
+  margin-bottom: 25px;
+}
+
+.chart-header h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.chart-info {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.chart-info span {
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #e9ecef;
+}
+
+.chart-container {
+  margin: 25px 0;
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.custom-tooltip {
+  background: white;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.custom-tooltip .label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.custom-tooltip .demand {
+  color: #8884d8;
+  margin: 4px 0;
+}
+
+.custom-tooltip .price {
+  color: #82ca9d;
+  margin: 4px 0;
+}
+
+.custom-tooltip .type {
+  font-style: italic;
+  color: #666;
+  margin: 4px 0;
+}
+
+.custom-tooltip .event {
+  color: #ff7300;
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 25px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.legend-color.historical {
+  background: linear-gradient(45deg, #8884d8, #82ca9d);
+}
+
+.legend-color.predicted {
+  background: linear-gradient(45deg, #8884d8, #82ca9d);
+  opacity: 0.6;
+  border: 2px dashed #666;
+}
+
+.legend-color.event {
+  background: #ff7300;
+}
+
+.adjust-button {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #ff7300 0%, #ff9500 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 20px;
+}
+
+.adjust-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 115, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .chart-info {
+    gap: 15px;
+  }
+  
+  .chart-info span {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+  
+  .chart-container {
+    padding: 15px;
+  }
+  
+  .chart-legend {
+    gap: 15px;
+  }
+  
+  .chart-header h2 {
+    font-size: 1.5rem;
+  }
+}

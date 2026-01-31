@@ -1,0 +1,111 @@
+.crop-health h2 {
+  color: #333;
+  margin-bottom: 5px;
+  font-size: 1.5rem;
+}
+
+.health-subtitle {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.health-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.health-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #e9ecef;
+  text-align: center;
+}
+
+.health-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.health-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.health-icon {
+  font-size: 1.5rem;
+}
+
+.health-score {
+  margin-bottom: 15px;
+}
+
+.score-circle {
+  width: 80px;
+  height: 80px;
+  border: 4px solid;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.score-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.score-label {
+  font-size: 0.7rem;
+  color: #666;
+}
+
+.health-details {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.detail-row span:first-child {
+  color: #666;
+}
+
+.detail-row span:last-child {
+  font-weight: 600;
+  color: #333;
+}
+
+.status.excellent { color: #28a745; }
+.status.good { color: #6f42c1; }
+.status.fair { color: #fd7e14; }
+.status.poor { color: #dc3545; }
+
+.satellite-info {
+  font-size: 0.8rem;
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .health-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .health-card {
+    padding: 15px;
+  }
+}
